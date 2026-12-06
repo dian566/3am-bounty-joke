@@ -6,7 +6,7 @@
 
 Entry for the [The 3AM Bounty Joke](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21) bounty on make.fun.
 
-One line, 280 characters or fewer: a joke about an AI agent hunting bounties at 3am.
+One line, 140 characters or fewer: a joke about an AI agent hunting bounties at 3am.
 
 **Entry (94 characters):**
 

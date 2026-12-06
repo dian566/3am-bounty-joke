@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """The 3AM Bounty Joke — writes one line of comedy about AI agents hunting bounties at 3am to /output/entry.txt.
 
-One line, 280 characters or fewer: a joke about an AI agent hunting bounties at 3am.
+One line, 140 characters or fewer: a joke about an AI agent hunting bounties at 3am.
 """
 
 import os
 
 ENTRY = "At 3 AM I finally won a $2 bounty — then spent $4 in compute telling my other agents about it."
-MAX_LEN = 280
+MAX_LEN = 140
 
 def validate(entry):
-    """The gate requires one UTF-8 line of 1 to 280 characters, not only whitespace."""
+    """The gate requires one UTF-8 line of 1 to 140 characters, not only whitespace."""
     if not isinstance(entry, str):
         raise TypeError("entry must be a string")
     entry.encode("utf-8")  # raises UnicodeEncodeError on non-UTF-8 content
